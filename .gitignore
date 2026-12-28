@@ -1,0 +1,14 @@
+# 依赖
+node_modules/
+
+# 构建产物
+src-tauri/target/
+
+# 运行时数据（录音缓存与播放列表）
+data/
+
+# 日志
+*.log
+
+# 免安装包输出
+dist-portable/

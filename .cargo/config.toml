@@ -1,0 +1,7 @@
+# 项目级 cargo 源配置:全局 ~/.cargo/config.toml 的 rsproxy.cn(字节镜像)当前大面积 504 不可用,
+# 本项目临时切换到清华 TUNA 稀疏镜像(连通性已验证 200)。删除本文件即可恢复全局配置。
+[source.crates-io]
+replace-with = "tuna-sparse"
+
+[source.tuna-sparse]
+registry = "sparse+https://mirrors.tuna.tsinghua.edu.cn/crates.io-index/"
