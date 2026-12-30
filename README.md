@@ -4,6 +4,12 @@
 
 [中文文档 / Chinese docs](README.zh-CN.md)
 
+## ⬇️ Download
+
+**[CoreRadioPlayer-1.0.0-win-x64-portable.zip](https://github.com/pengwukui/coreradio-player/releases/download/v1.0.0/CoreRadioPlayer-1.0.0-win-x64-portable.zip)** — Windows x64 portable build, no installation required (~3.5 MB).
+
+Extract the zip and run `coreradio-player.exe`. All versions: [Releases](https://github.com/pengwukui/coreradio-player/releases/tag/v1.0.0).
+
 ## Why I built this
 
 I usually listen to CORE RADIO during my afternoon nap, but the web version keeps disconnecting and ends up waking me up way too early. The office is a bit noisy, so I need something playing to fall asleep — that's why I made this tool: a player that simply never drops the connection.

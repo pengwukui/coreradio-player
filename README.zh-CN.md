@@ -4,6 +4,12 @@
 
 [English docs](README.md)
 
+## ⬇️ 下载
+
+**[CoreRadioPlayer-1.0.0-win-x64-portable.zip](https://github.com/pengwukui/coreradio-player/releases/download/v1.0.0/CoreRadioPlayer-1.0.0-win-x64-portable.zip)** —— Windows x64 免安装版（约 3.5 MB），解压即用。
+
+解压后直接运行 `coreradio-player.exe`。全部版本见 [Releases 页面](https://github.com/pengwukui/coreradio-player/releases/tag/v1.0.0)。
+
 ## 为什么做这个
 
 我经常在睡午觉的时候听 CORE RADIO，但网页版经常断连，导致我睡觉中提早清醒（公司有点吵，必须听歌才能睡着）。所以才做了这么个“不会断连”的听歌工具。
